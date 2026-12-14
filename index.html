@@ -1,0 +1,1711 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+<meta name="apple-mobile-web-app-capable" content="yes" />
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+<meta name="apple-mobile-web-app-title" content="HIROgames" />
+<meta name="theme-color" content="#0A192F" />
+<link rel="apple-touch-icon" sizes="180x180" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20180%20180%22%3E%3Crect%20width%3D%22180%22%20height%3D%22180%22%20rx%3D%2238%22%20fill%3D%22%230A192F%22/%3E%3Crect%20x%3D%2210%22%20y%3D%2210%22%20width%3D%22160%22%20height%3D%22160%22%20rx%3D%2230%22%20fill%3D%22none%22%20stroke%3D%22%23D4AF37%22%20stroke-width%3D%226%22/%3E%3Ccircle%20cx%3D%2290%22%20cy%3D%2276%22%20r%3D%2236%22%20fill%3D%22%2316325B%22%20stroke%3D%22%23F3D56B%22%20stroke-width%3D%224%22/%3E%3Ctext%20x%3D%2290%22%20y%3D%2290%22%20text-anchor%3D%22middle%22%20fill%3D%22%23F3D56B%22%20font-family%3D%22sans-serif%22%20font-size%3D%2238%22%20font-weight%3D%22900%22%3EHG%3C/text%3E%3Ctext%20x%3D%2290%22%20y%3D%22142%22%20text-anchor%3D%22middle%22%20fill%3D%22%23F8FAFC%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20font-weight%3D%22800%22%3EHIROgames%3C/text%3E%3C/svg%3E" />
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20180%20180%22%3E%3Crect%20width%3D%22180%22%20height%3D%22180%22%20rx%3D%2238%22%20fill%3D%22%230A192F%22/%3E%3Crect%20x%3D%2210%22%20y%3D%2210%22%20width%3D%22160%22%20height%3D%22160%22%20rx%3D%2230%22%20fill%3D%22none%22%20stroke%3D%22%23D4AF37%22%20stroke-width%3D%226%22/%3E%3Ccircle%20cx%3D%2290%22%20cy%3D%2276%22%20r%3D%2236%22%20fill%3D%22%2316325B%22%20stroke%3D%22%23F3D56B%22%20stroke-width%3D%224%22/%3E%3Ctext%20x%3D%2290%22%20y%3D%2290%22%20text-anchor%3D%22middle%22%20fill%3D%22%23F3D56B%22%20font-family%3D%22sans-serif%22%20font-size%3D%2238%22%20font-weight%3D%22900%22%3EHG%3C/text%3E%3Ctext%20x%3D%2290%22%20y%3D%22142%22%20text-anchor%3D%22middle%22%20fill%3D%22%23F8FAFC%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20font-weight%3D%22800%22%3EHIROgames%3C/text%3E%3C/svg%3E" />
+<link rel="manifest" href="data:application/manifest+json,%7B%22name%22%3A%20%22HIROgames%22%2C%20%22short_name%22%3A%20%22HIROgames%22%2C%20%22start_url%22%3A%20%22.%22%2C%20%22display%22%3A%20%22standalone%22%2C%20%22background_color%22%3A%20%22%230A192F%22%2C%20%22theme_color%22%3A%20%22%230A192F%22%2C%20%22icons%22%3A%20%5B%7B%22src%22%3A%20%22data%3Aimage/svg%2Bxml%2C%253Csvg%2520xmlns%253D%2522http%253A//www.w3.org/2000/svg%2522%2520viewBox%253D%25220%25200%2520180%2520180%2522%253E%253Crect%2520width%253D%2522180%2522%2520height%253D%2522180%2522%2520rx%253D%252238%2522%2520fill%253D%2522%25230A192F%2522/%253E%253Crect%2520x%253D%252210%2522%2520y%253D%252210%2522%2520width%253D%2522160%2522%2520height%253D%2522160%2522%2520rx%253D%252230%2522%2520fill%253D%2522none%2522%2520stroke%253D%2522%2523D4AF37%2522%2520stroke-width%3D%226%2522/%253E%253Ccircle%2520cx%253D%252290%2522%2520cy%253D%252276%2522%2520r%253D%252236%2522%2520fill%253D%2522%252316325B%2522%2520stroke%3D%2522%2523F3D56B%2522%2520stroke-width%3D%224%2522/%253E%253Ctext%2520x%253D%252290%2522%2520y%3D%252290%2522%2520text-anchor%3D%22middle%2522%2520fill%3D%22%2523F3D56B%2522%2520font-family%3D%22sans-serif%2522%2520font-size%3D%252238%2522%2520font-weight%3D%22900%22%3EHG%3C/text%3E%3Ctext%2520x%253D%252290%2522%2520y%3D%2522142%2522%2520text-anchor%3D%22middle%2522%2520fill%3D%2522%2523F8FAFC%2522%2520font-family%3D%22sans-serif%2522%2520font-size%3D%252222%2522%2520font-weight%3D%22800%2522%3EHIROgames%3C/text%3E%3C/svg%3E%22%2C%20%22sizes%22%3A%20%22180x180%22%2C%20%22type%22%3A%20%22image/svg%2Bxml%22%2C%20%22purpose%22%3A%20%22any%22%7D%5D%7D" />
+<title>HIROgames — 重機カンパニー育成＆ミッション</title>
+<style>
+  :root {
+    --navy: #0A192F;
+    --navy-2: #112240;
+    --navy-3: #1D3557;
+    --gold: #D4AF37;
+    --gold-light: #F3D56B;
+    --white: #F8FAFC;
+    --card-bg: rgba(17, 34, 64, 0.92);
+    --border-gold: rgba(212, 175, 55, 0.55);
+    --accent-cyan: #38BDF8;
+    --accent-green: #22C55E;
+    --accent-amber: #F59E0B;
+    --accent-rose: #FB7185;
+    --shadow-hard: 0 8px 24px rgba(2, 12, 27, 0.65);
+  }
+  * {
+    box-sizing: border-box;
+    -webkit-tap-highlight-color: transparent;
+    user-select: none;
+    -webkit-user-select: none;
+  }
+  html, body {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    height: 100%;
+    background: radial-gradient(circle at 20% 0%, #172E54 0%, var(--navy) 60%, #050D1A 100%);
+    color: var(--white);
+    font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Noto Sans JP", sans-serif;
+    overflow-x: hidden;
+    overflow-y: auto;
+    touch-action: auto;
+  }
+  .app-shell {
+    display: flex;
+    flex-direction: column;
+    min-height: 100dvh;
+    max-width: 960px;
+    margin: 0 auto;
+    padding-top: env(safe-area-inset-top);
+    padding-bottom: env(safe-area-inset-bottom);
+  }
+  .top-bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    padding: 8px 12px;
+    background: rgba(10, 25, 47, 0.94);
+    border-bottom: 1.5px solid var(--border-gold);
+    z-index: 20;
+    flex-shrink: 0;
+  }
+  .brand-badge {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    cursor: pointer;
+  }
+  .hiro-logo-mark {
+    width: 34px;
+    height: 34px;
+    border-radius: 10px;
+    background: linear-gradient(145deg, #16325B, var(--navy));
+    border: 2px solid var(--gold);
+    display: grid;
+    place-items: center;
+    font-weight: 900;
+    font-size: 16px;
+    color: var(--gold-light);
+    box-shadow: 0 0 12px rgba(212, 175, 55, 0.35);
+    letter-spacing: -0.5px;
+  }
+  .brand-titles { line-height: 1.1; }
+  .brand-name { font-size: 15px; font-weight: 800; letter-spacing: 0.6px; color: var(--white); }
+  .brand-name span { color: var(--gold-light); }
+  .brand-sub { font-size: 10px; color: #CBD5E1; }
+  .hud-pills { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; justify-content: flex-end; }
+  .hud-pill {
+    background: var(--navy-2);
+    border: 1px solid rgba(212, 175, 55, 0.4);
+    border-radius: 999px;
+    padding: 4px 10px;
+    font-size: 11px;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    white-space: nowrap;
+  }
+  .hud-pill .gold-txt { color: var(--gold-light); }
+  .hud-pill .cyan-txt { color: var(--accent-cyan); }
+  .hud-pill .green-txt { color: var(--accent-green); }
+  .save-indicator {
+    font-size: 10px;
+    padding: 3px 8px;
+    border-radius: 999px;
+    background: rgba(34, 197, 94, 0.16);
+    border: 1px solid rgba(34, 197, 94, 0.5);
+    color: #86EFAC;
+    font-weight: 700;
+    transition: transform 0.2s ease, background 0.2s ease;
+  }
+  .save-indicator.saving {
+    transform: scale(1.06);
+    background: rgba(212, 175, 55, 0.28);
+    border-color: var(--gold-light);
+    color: var(--gold-light);
+  }
+  .nav-tabs {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 4px;
+    padding: 6px 8px;
+    background: rgba(8, 20, 38, 0.92);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    flex-shrink: 0;
+  }
+  .nav-btn {
+    background: var(--navy-2);
+    border: 1px solid rgba(148, 163, 184, 0.25);
+    border-radius: 10px;
+    color: #CBD5E1;
+    font-size: 11px;
+    font-weight: 700;
+    padding: 7px 4px;
+    cursor: pointer;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 2px;
+    transition: all 0.15s ease;
+  }
+  .nav-btn .ico { font-size: 15px; line-height: 1; }
+  .nav-btn.active {
+    background: linear-gradient(180deg, #1E3A66, #13284A);
+    border-color: var(--gold);
+    color: var(--gold-light);
+    box-shadow: 0 0 12px rgba(212, 175, 55, 0.25);
+  }
+  .main-view {
+    flex: 1;
+    overflow-y: auto;
+    -webkit-overflow-scrolling: touch;
+    padding: 10px 12px 24px;
+    position: relative;
+  }
+  .panel { display: none; animation: fadeIn 0.2s ease; }
+  .panel.active { display: block; }
+  @keyframes fadeIn {
+    from { opacity: 0; transform: translateY(4px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+  .card {
+    background: var(--card-bg);
+    border: 1.5px solid var(--border-gold);
+    border-radius: 16px;
+    padding: 12px;
+    margin-bottom: 12px;
+    box-shadow: var(--shadow-hard);
+  }
+  .card-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    margin-bottom: 8px;
+  }
+  .card-title {
+    font-size: 14px;
+    font-weight: 800;
+    color: var(--gold-light);
+    display: flex;
+    align-items: center;
+    gap: 6px;
+  }
+  .btn {
+    border: none;
+    border-radius: 12px;
+    padding: 9px 14px;
+    font-size: 12px;
+    font-weight: 800;
+    cursor: pointer;
+    color: var(--navy);
+    background: linear-gradient(180deg, var(--gold-light), var(--gold));
+    box-shadow: 0 4px 0 #8A6D14;
+    transition: transform 0.08s ease;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+  }
+  .btn:active { transform: translateY(3px); box-shadow: 0 1px 0 #8A6D14; }
+  .btn-secondary {
+    background: linear-gradient(180deg, #334155, #1E293B);
+    color: var(--white);
+    border: 1px solid rgba(212, 175, 55, 0.4);
+    box-shadow: 0 4px 0 #0F172A;
+  }
+  .btn-secondary:active { transform: translateY(3px); box-shadow: 0 1px 0 #0F172A; }
+  .btn-cyan {
+    background: linear-gradient(180deg, #7DD3FC, #0284C7);
+    color: #041221;
+    box-shadow: 0 4px 0 #075985;
+  }
+  .btn-green {
+    background: linear-gradient(180deg, #86EFAC, #16A34A);
+    color: #052E16;
+    box-shadow: 0 4px 0 #14532D;
+  }
+  .btn-sm { padding: 6px 10px; font-size: 11px; border-radius: 9px; }
+  .site-stage-wrap {
+    position: relative;
+    border-radius: 14px;
+    overflow: hidden;
+    border: 2px solid var(--gold);
+    background: #0B192C;
+  }
+  canvas#siteCanvas {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 10;
+    touch-action: none;
+  }
+  .mission-banner {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    background: rgba(10, 25, 47, 0.9);
+    border-bottom: 1px solid rgba(212, 175, 55, 0.35);
+    padding: 8px 10px;
+    font-size: 12px;
+  }
+  .progress-track {
+    flex: 1;
+    min-width: 140px;
+    height: 14px;
+    background: #06101E;
+    border-radius: 999px;
+    border: 1px solid rgba(212, 175, 55, 0.45);
+    overflow: hidden;
+    position: relative;
+  }
+  .progress-fill {
+    height: 100%;
+    width: 0%;
+    background: linear-gradient(90deg, #22C55E, #FACC15, #F97316);
+    transition: width 0.2s ease;
+  }
+  .progress-label {
+    position: absolute;
+    inset: 0;
+    display: grid;
+    place-items: center;
+    font-size: 10px;
+    font-weight: 900;
+    color: #FFFFFF;
+    text-shadow: 0 1px 2px #000;
+  }
+  .control-pad {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 8px;
+    margin-top: 10px;
+  }
+  .pad-btn {
+    padding: 13px 6px;
+    border-radius: 12px;
+    border: 1.5px solid rgba(212, 175, 55, 0.5);
+    background: linear-gradient(180deg, #1E3A66, #0F203D);
+    color: var(--white);
+    font-size: 13px;
+    font-weight: 800;
+    cursor: pointer;
+    box-shadow: 0 4px 0 #07101F;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 2px;
+  }
+  .pad-btn:active, .pad-btn.pressed {
+    transform: translateY(3px);
+    background: linear-gradient(180deg, var(--gold-light), var(--gold));
+    color: var(--navy);
+    box-shadow: 0 1px 0 #07101F;
+  }
+  .pad-sub { font-size: 9px; opacity: 0.85; }
+  .mission-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(74px, 1fr));
+    gap: 6px;
+    max-height: 220px;
+    overflow-y: auto;
+    padding: 4px;
+  }
+  .m-tile {
+    background: #0D1F3B;
+    border: 1px solid rgba(148, 163, 184, 0.3);
+    border-radius: 10px;
+    padding: 6px 4px;
+    text-align: center;
+    cursor: pointer;
+    font-size: 11px;
+    font-weight: 700;
+  }
+  .m-tile.current {
+    border-color: var(--gold-light);
+    background: rgba(212, 175, 55, 0.22);
+    color: var(--gold-light);
+  }
+  .m-tile.cleared {
+    border-color: rgba(34, 197, 94, 0.65);
+    background: rgba(34, 197, 94, 0.12);
+  }
+  .m-stars { font-size: 10px; color: var(--gold-light); letter-spacing: -1px; }
+  .rig-showcase {
+    display: grid;
+    grid-template-columns: 1fr 1.2fr;
+    gap: 12px;
+    align-items: center;
+  }
+  @media (max-width: 640px) { .rig-showcase { grid-template-columns: 1fr; } }
+  .rig-preview-box {
+    background: radial-gradient(circle at 50% 35%, #234373, #091526);
+    border: 1.5px solid var(--gold);
+    border-radius: 14px;
+    padding: 12px;
+    text-align: center;
+  }
+  .stat-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    padding: 8px 10px;
+    background: rgba(9, 21, 38, 0.75);
+    border-radius: 10px;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    margin-bottom: 8px;
+    font-size: 12px;
+  }
+  .color-dots { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 6px; }
+  .color-dot {
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    border: 2px solid rgba(255, 255, 255, 0.4);
+    cursor: pointer;
+  }
+  .color-dot.selected {
+    border-color: var(--gold-light);
+    transform: scale(1.15);
+    box-shadow: 0 0 10px var(--gold-light);
+  }
+  .filter-bar { display: flex; gap: 6px; overflow-x: auto; padding-bottom: 6px; margin-bottom: 8px; }
+  .chip {
+    background: #0D1F3B;
+    border: 1px solid rgba(212, 175, 55, 0.35);
+    color: #E2E8F0;
+    border-radius: 999px;
+    padding: 5px 11px;
+    font-size: 11px;
+    font-weight: 700;
+    white-space: nowrap;
+    cursor: pointer;
+  }
+  .chip.active { background: var(--gold); color: var(--navy); border-color: var(--gold-light); }
+  .zukan-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(112px, 1fr)); gap: 8px; }
+  .z-card {
+    background: #0C1C35;
+    border: 1px solid rgba(148, 163, 184, 0.28);
+    border-radius: 12px;
+    padding: 8px;
+    text-align: center;
+    cursor: pointer;
+    position: relative;
+    transition: transform 0.12s ease, border-color 0.12s ease;
+  }
+  .z-card:active { transform: scale(0.97); }
+  .z-card.owned { border-color: rgba(212, 175, 55, 0.7); background: linear-gradient(180deg, #152C52, #0B192F); }
+  .z-card.active-char { border-color: var(--accent-cyan); box-shadow: 0 0 12px rgba(56, 189, 248, 0.45); }
+  .z-sprite-box { width: 64px; height: 64px; margin: 0 auto 6px; display: grid; place-items: center; }
+  .z-name { font-size: 11px; font-weight: 800; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .z-meta { font-size: 9px; color: #94A3B8; margin-top: 2px; }
+  .z-tag {
+    position: absolute;
+    top: 5px;
+    right: 5px;
+    font-size: 9px;
+    font-weight: 900;
+    padding: 1px 5px;
+    border-radius: 6px;
+    background: rgba(212, 175, 55, 0.22);
+    color: var(--gold-light);
+  }
+  .draw-layout { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+  @media (max-width: 700px) { .draw-layout { grid-template-columns: 1fr; } }
+  canvas#drawCanvas {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    max-width: 300px;
+    display: block;
+    margin: 0 auto;
+    background: #FFFFFF;
+    border-radius: 14px;
+    border: 2px solid var(--gold);
+    touch-action: none;
+  }
+  canvas#preview25DCanvas {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    max-width: 300px;
+    display: block;
+    margin: 0 auto;
+    background: radial-gradient(circle at 50% 30%, #1E3A66, #071120);
+    border-radius: 14px;
+    border: 2px solid var(--accent-cyan);
+  }
+  .modal-backdrop {
+    position: fixed;
+    inset: 0;
+    background: rgba(2, 8, 20, 0.78);
+    display: none;
+    align-items: center;
+    justify-content: center;
+    padding: 14px;
+    z-index: 60;
+  }
+  .modal-backdrop.open { display: flex; }
+  .modal-card {
+    background: linear-gradient(180deg, #142A4E, #0B192E);
+    border: 2px solid var(--gold);
+    border-radius: 18px;
+    max-width: 460px;
+    width: 100%;
+    max-height: 86dvh;
+    overflow-y: auto;
+    padding: 16px;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.85);
+  }
+  .toast {
+    position: fixed;
+    bottom: 20px;
+    left: 50%;
+    transform: translateX(-50%) translateY(20px);
+    background: rgba(10, 25, 47, 0.96);
+    border: 1.5px solid var(--gold-light);
+    color: var(--white);
+    padding: 9px 16px;
+    border-radius: 999px;
+    font-size: 12px;
+    font-weight: 800;
+    opacity: 0;
+    pointer-events: none;
+    transition: all 0.22s ease;
+    z-index: 80;
+    white-space: nowrap;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.6);
+  }
+  .toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
+  .hub-modes-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px; }
+  @media (min-width: 640px) { .hub-modes-grid { grid-template-columns: repeat(5, 1fr); } }
+  .mode-box { background: #0D1F3B; border: 1px solid rgba(212, 175, 55, 0.35); border-radius: 12px; padding: 9px; font-size: 11px; }
+  .mode-box.ready { border-color: var(--gold-light); background: linear-gradient(180deg, #18325C, #0D1D36); }
+  .mode-badge { display: inline-block; font-size: 9px; font-weight: 900; padding: 2px 6px; border-radius: 6px; margin-top: 4px; }
+  .badge-play { background: var(--gold); color: var(--navy); }
+  .badge-next { background: rgba(148, 163, 184, 0.2); color: #CBD5E1; }
+  .mono-code {
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+    letter-spacing: 3px;
+    font-size: 16px;
+    font-weight: 900;
+    color: var(--gold-light);
+    background: #071120;
+    padding: 6px 12px;
+    border-radius: 8px;
+    border: 1px solid rgba(212, 175, 55, 0.45);
+    display: inline-block;
+  }
+</style>
+</head>
+<body>
+<div class="app-shell">
+  <header class="top-bar">
+    <div class="brand-badge" onclick="switchTab('hub')">
+      <div class="hiro-logo-mark">HG</div>
+      <div class="brand-titles">
+        <div class="brand-name">HIRO<span>games</span></div>
+        <div class="brand-sub">重機カンパニー＆800種共通図鑑</div>
+      </div>
+    </div>
+    <div class="hud-pills">
+      <div class="hud-pill">🪙 <span class="gold-txt" id="hudCoins">0</span></div>
+      <div class="hud-pill">✨ <span class="cyan-txt" id="hudExp">0</span></div>
+      <div class="hud-pill">📚 <span class="green-txt" id="hudZukan">0/800</span></div>
+      <div class="save-indicator" id="saveBadge">自動保存ON</div>
+    </div>
+  </header>
+
+  <nav class="nav-tabs" aria-label="メインナビゲーション">
+    <button class="nav-btn active" data-tab="site" onclick="switchTab('site')">
+      <span class="ico">🚜</span><span>重機現場</span>
+    </button>
+    <button class="nav-btn" data-tab="garage" onclick="switchTab('garage')">
+      <span class="ico">⚡</span><span>育成・進化</span>
+    </button>
+    <button class="nav-btn" data-tab="zukan" onclick="switchTab('zukan')">
+      <span class="ico">📖</span><span>共通図鑑</span>
+    </button>
+    <button class="nav-btn" data-tab="draw" onclick="switchTab('draw')">
+      <span class="ico">🎨</span><span>2.5Dお絵かき</span>
+    </button>
+    <button class="nav-btn" data-tab="hub" onclick="switchTab('hub')">
+      <span class="ico">🌐</span><span>ハブ・親子</span>
+    </button>
+  </nav>
+
+  <main class="main-view">
+    <section id="panel-site" class="panel active">
+      <div class="card" style="padding: 8px;">
+        <div class="mission-banner">
+          <div>
+            <strong id="mTitle" style="color: var(--gold-light);">M01: ルーキー掘削スタート</strong>
+            <span id="mDesc" style="color: #CBD5E1; margin-left: 6px; font-size: 11px;">土砂を掘ってトラックへ運ぼう！</span>
+          </div>
+          <div style="display:flex; align-items:center; gap:8px;">
+            <span id="mTimer" style="font-weight:900; color:#FDE047;">⏱ 45s</span>
+            <span id="mEventBadge" style="font-size:10px; padding:2px 7px; border-radius:999px; background:rgba(56,189,248,0.2); color:#7DD3FC; font-weight:800;">通常現場</span>
+          </div>
+        </div>
+        <div class="site-stage-wrap">
+          <canvas id="siteCanvas" width="800" height="500"></canvas>
+        </div>
+        <div style="display:flex; align-items:center; gap:10px; margin-top:8px;">
+          <div class="progress-track">
+            <div class="progress-fill" id="mProgressFill"></div>
+            <div class="progress-label" id="mProgressLabel">0 / 5</div>
+          </div>
+          <button class="btn btn-sm btn-secondary" onclick="triggerHelpMode()">🛟 おたすけ</button>
+          <button class="btn btn-sm btn-secondary" onclick="restartCurrentMission()">↻ リスタート</button>
+        </div>
+        <div class="control-pad">
+          <button class="pad-btn" id="btnLeft">⬅️<span>左へ</span><span class="pad-sub">A / ←</span></button>
+          <button class="pad-btn" id="btnRight">➡️<span>右へ</span><span class="pad-sub">D / →</span></button>
+          <button class="pad-btn" id="btnAction">⛏️<span>掘る・積む</span><span class="pad-sub">Space / Tap</span></button>
+          <button class="pad-btn" id="btnBoost">🔥<span>ブースト</span><span class="pad-sub">Shift / 逆転</span></button>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-header">
+          <div class="card-title">📋 ミッション一覧（全100個＋アップデート拡張枠）</div>
+          <div style="display:flex; gap:6px;">
+            <button class="btn btn-sm btn-cyan" onclick="jumpToNextMission()">▶ 続きから</button>
+            <button class="btn btn-sm btn-secondary" onclick="openExpansionModal()">➕ 拡張パック(101+)</button>
+          </div>
+        </div>
+        <div style="font-size:11px; color:#94A3B8; margin-bottom:8px;">
+          クリア済み：<strong id="clearCountStat" style="color:#86EFAC;">0 / 100</strong> ／ 合計☆獲得：<strong id="starTotalStat" style="color:var(--gold-light);">0</strong> ／ いつでも好きなクリア済みミッションを再挑戦できます。
+        </div>
+        <div class="mission-grid" id="missionGrid"></div>
+      </div>
+    </section>
+
+    <section id="panel-garage" class="panel">
+      <div class="card">
+        <div class="card-header">
+          <div class="card-title">🚜 重機＆搭乗キャラ 育成・3段階＋α進化・凸</div>
+          <span id="rigStageBadge" class="hud-pill" style="color:var(--gold-light);">第1形態</span>
+        </div>
+        <div class="rig-showcase">
+          <div class="rig-preview-box">
+            <canvas id="rigPreviewCanvas" width="220" height="160" style="width:100%; max-width:220px; height:auto;"></canvas>
+            <div id="rigNameDisplay" style="font-size:14px; font-weight:900; color:var(--gold-light); margin-top:4px;">チビショベル</div>
+            <div id="rigSubDisplay" style="font-size:11px; color:#CBD5E1;">Lv.1 ｜ 凸：0回 ｜ 搭乗：未設定</div>
+            <div class="color-dots" id="colorDots" style="justify-content:center;"></div>
+          </div>
+          <div>
+            <div class="stat-row">
+              <div>
+                <strong>⛏️ 掘削＆積載レベル（Lv.<span id="rigLvVal">1</span>）</strong>
+                <div style="font-size:10px; color:#94A3B8;">パワー・スピード・獲得スコア上昇</div>
+              </div>
+              <button class="btn btn-sm" id="btnLvUp" onclick="upgradeRigLevel()">強化 (🪙100)</button>
+            </div>
+            <div class="stat-row">
+              <div>
+                <strong>🧬 進化（3段階＋α：<span id="evoStageLabel">1/4</span>）</strong>
+                <div id="evoReqText" style="font-size:10px; color:#FDE047;">次の進化：Lv.2で第2形態へ！</div>
+              </div>
+              <button class="btn btn-sm btn-green" id="btnEvolve" onclick="evolveRig()">進化する</button>
+            </div>
+            <div class="stat-row">
+              <div>
+                <strong>💎 限界突破（凸：<span id="totsuVal">0</span> / 5）</strong>
+                <div style="font-size:10px; color:#94A3B8;">コアまたはコインで上限解放＆＋α覚醒へ</div>
+              </div>
+              <button class="btn btn-sm btn-cyan" id="btnTotsu" onclick="totsuRig()">凸る (コア1/🪙300)</button>
+            </div>
+            <div class="stat-row" style="margin-bottom:0;">
+              <div>
+                <strong>🧩 進化アイテム＆リサイクル</strong>
+                <div id="itemInventoryText" style="font-size:10px; color:#CBD5E1;">超合金コア: 1 ｜ 黄金ギア: 2</div>
+              </div>
+              <button class="btn btn-sm btn-secondary" onclick="recycleMaterials()">♻️ まとめ変換</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="panel-zukan" class="panel">
+      <div class="card">
+        <div class="card-header">
+          <div class="card-title">📖 全16系統・800種 共通図鑑（ハイブリッド表示）</div>
+          <span id="zukanSummaryBadge" class="hud-pill">所持: 0 / 800</span>
+        </div>
+        <div style="font-size:11px; color:#CBD5E1; margin-bottom:8px;">
+          ゲットしたキャラは<strong>全10モード共通</strong>で使えます。未ゲットは「シルエット＋入手先ヒント（一部？？？）」で表示されます。
+        </div>
+        <div class="filter-bar" id="familyFilterBar"></div>
+        <div style="display:flex; gap:6px; margin-bottom:8px; flex-wrap:wrap;">
+          <button class="chip active" id="filterAll" onclick="setOwnershipFilter('all')">すべて表示</button>
+          <button class="chip" id="filterOwned" onclick="setOwnershipFilter('owned')">ゲット済みのみ</button>
+          <button class="chip" id="filterRigOnly" onclick="setOwnershipFilter('rig')">重機カンパニー限定</button>
+        </div>
+        <div class="zukan-grid" id="zukanGrid"></div>
+      </div>
+    </section>
+
+    <section id="panel-draw" class="panel">
+      <div class="card">
+        <div class="card-header">
+          <div class="card-title">🎨 お絵かき → 2.5D立体マイキャラ化</div>
+          <span class="hud-pill" style="color:var(--accent-cyan);">全モード連動</span>
+        </div>
+        <div class="draw-layout">
+          <div>
+            <canvas id="drawCanvas" width="300" height="300"></canvas>
+            <div style="display:flex; gap:6px; margin-top:8px; flex-wrap:wrap; justify-content:center;">
+              <button class="color-dot selected" style="background:#EF4444;" onclick="setPenColor('#EF4444', this)"></button>
+              <button class="color-dot" style="background:#F59E0B;" onclick="setPenColor('#F59E0B', this)"></button>
+              <button class="color-dot" style="background:#22C55E;" onclick="setPenColor('#22C55E', this)"></button>
+              <button class="color-dot" style="background:#3B82F6;" onclick="setPenColor('#3B82F6', this)"></button>
+              <button class="color-dot" style="background:#A855F7;" onclick="setPenColor('#A855F7', this)"></button>
+              <button class="color-dot" style="background:#111827;" onclick="setPenColor('#111827', this)"></button>
+              <button class="btn btn-sm btn-secondary" onclick="clearDrawCanvas()">消す</button>
+            </div>
+          </div>
+          <div style="text-align:center;">
+            <canvas id="preview25DCanvas" width="300" height="300"></canvas>
+            <div style="margin-top:8px; display:flex; gap:6px; justify-content:center; flex-wrap:wrap;">
+              <input id="customCharName" type="text" maxlength="10" placeholder="マイキャラ名（例：ピコまる）"
+                style="padding:7px 10px; border-radius:9px; border:1px solid var(--gold); background:#071120; color:#FFF; font-size:12px; width:165px;" />
+              <button class="btn btn-sm btn-green" onclick="saveCustom25DChar()">✨ 立体キャラ決定＆図鑑登録</button>
+              <button class="btn btn-sm btn-cyan" onclick="playCustomVoice()">🔊 声を鳴らす</button>
+            </div>
+            <div id="customCharList" style="margin-top:8px; font-size:11px; color:#CBD5E1;"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="panel-hub" class="panel">
+      <div class="card">
+        <div class="card-header">
+          <div class="card-title">👨‍👩‍👧‍👦 親子オンライン（合言葉・協力＆対戦・ルール反転）</div>
+          <span id="onlineStatusBadge" class="hud-pill" style="color:#86EFAC;">オフライン待機</span>
+        </div>
+        <div style="display:flex; flex-wrap:wrap; gap:8px; align-items:center; margin-bottom:10px;">
+          <div>
+            <div style="font-size:10px; color:#94A3B8;">4桁の合言葉（ルームコード）</div>
+            <div class="mono-code" id="roomCodeDisplay">7429</div>
+          </div>
+          <button class="btn btn-sm btn-secondary" onclick="shuffleRoomCode()">🎲 合言葉変更</button>
+          <button class="btn btn-sm btn-green" onclick="toggleOnlineSession('coop')">🤝 協力モード接続</button>
+          <button class="btn btn-sm btn-cyan" onclick="toggleOnlineSession('flip')">⚔️ 対戦・ルール反転</button>
+        </div>
+        <div id="onlineRuleNote" style="font-size:11px; color:#CBD5E1; background:#091526; padding:8px 10px; border-radius:10px;">
+          合言葉を合わせると、重機現場でも「協力積み込み」や「後半ルール反転（お宝逆転タイム）」を親子で楽しめます。
+        </div>
+      </div>
+      <div class="card">
+        <div class="card-header">
+          <div class="card-title">🎮 HIROgames 全10モード構成（ハブ連動）</div>
+          <span class="hud-pill" style="color:var(--gold-light);">1/10 完成中</span>
+        </div>
+        <div class="hub-modes-grid" id="hubModesGrid"></div>
+      </div>
+      <div class="card">
+        <div class="card-header">
+          <div class="card-title">💾 常時自動保存＆データ保護</div>
+          <span style="font-size:11px; color:#86EFAC;">iOS PWA対応</span>
+        </div>
+        <div style="font-size:11px; color:#CBD5E1; margin-bottom:8px;">
+          すべての操作・クリア・進化・図鑑・立体キャラは変更と同時に自動保存されます（充電切れでも安心設計）。
+        </div>
+        <button class="btn btn-sm btn-secondary" onclick="confirmResetSave()">⚠️ セーブデータ初期化（2重確認）</button>
+      </div>
+    </section>
+  </main>
+</div>
+
+<div class="modal-backdrop" id="charModal" onclick="closeModalBackdrop(event)">
+  <div class="modal-card" id="charModalBody"></div>
+</div>
+<div class="toast" id="toastBox"></div>
+
+<script>
+(function() {
+  "use strict";
+  const STORAGE_KEY = "HIROGAMES_SAVE_V1_2026";
+  const FAMILIES = [
+    { id: 1, name: "可愛い系", short: "可愛い", color: "#F472B6", base: ["ぷにまる","もちふわ","うさぴょん","くまたん","ほしこ","みるく","いちごん","ひよこ丸","まるころ","ゆめかわ"], s2: ["もちふわキング","うさロイヤル","くまマスター","ほしスター","みるくプリンセス"], s3: ["超ぷにエンジェル","極上もち神","スターうさ帝"], plus: ["無限きゅん神","銀河ラブ皇"] },
+    { id: 2, name: "ポケモン系", short: "ポケモン", color: "#FB923C", base: ["ヒノッコ","ミズトカゲ","クサリフ","カミナリ子","イワコロ","カゼマル","コオリ仔","ダート坊","ヒカリ獣","ヤミキバ"], s2: ["ブレイズキャット","アクアドラゴ","リーフナイト","サンダーボルト","ロックタイタン"], s3: ["烈火のゴッド獣","深海カイザー","雷鳴の覇王"], plus: ["創世のモンスター神","次元超獣"] },
+    { id: 3, name: "アクション系", short: "アクション", color: "#38BDF8", base: ["コニンジャ","チビヒーロー","カンフー坊","カゼランナー","サムライ仔","アクロバット","ダッシュ丸","ストライク","ブレイカー","スピン子"], s2: ["疾風シノビ","ゴールデンヒーロー","拳聖マスター","閃光サムライ","ソニックランナー"], s3: ["影分身マスター","超武神","極限アクション王"], plus: ["無双の超人神","光速の伝説"] },
+    { id: 4, name: "人間系", short: "人間", color: "#60A5FA", base: ["ショベル少年","コック見習い","探検キッズ","博士ジュニア","大工っ子","レーサー坊","レンジャー","キャプテン","マイスター","ガードマン"], s2: ["現場エース","マスターシェフ","秘境ハンター","天才ドクター","匠の棟梁"], s3: ["伝説の監督王","ゴッドマイスター","超人コマンダー"], plus: ["世界一の親方神","未来の英雄王"] },
+    { id: 5, name: "魔界系", short: "魔界", color: "#A855F7", base: ["マカスライム","ヤミキノコ","ネバボム","マンドラ子","カゲボン","ドクロ丸","クリスタル魔","ウーズ坊","ナイト仔","マジン芽"], s2: ["ナイトメアblob","ダークマッシュ","アビスゴーレム","カオスナイト","ヘックスロード"], s3: ["深淵の魔界王","カオスエンペラー","魔導の支配者"], plus: ["奈落の超越神","暗黒の創世王"] },
+    { id: 6, name: "悪魔系", short: "悪魔", color: "#EF4444", base: ["コデビル","ツノッコ","ヘル仔","コウモリ丸","フレイム悪","インプ坊","ヴァンプ子","ブラッド","サタン芽","デーモン仔"], s2: ["ヘルウイング","クリムゾン悪","インフェルノ","ナイトデーモン","レッドアックス"], s3: ["冥界の魔王帝","業火のヘルロード","絶対悪魔神"], plus: ["終焉の魔王神","深紅の超帝"] },
+    { id: 7, name: "ロボット系", short: "ロボット", color: "#94A3B8", base: ["ミニメカ","ボルト丸","ギアッコ","ドローン仔","タンクロボ","アーム君","アイアン坊","ユニット01","サーボ子","コアメカ"], s2: ["パワーギアロボ","ギガントロボ","装甲ストライカー","ジェットメカ","重装バスター"], s3: ["超合金神機","アルティメットロボ","銀河要塞機"], plus: ["神鋼の超覚醒機","無限次元メカ"] },
+    { id: 8, name: "姫系", short: "姫", color: "#F9A8D4", base: ["プチプリンセス","リボン姫","ローズ子","クリスタル姫","フローラ","スター姫","ティアラ仔","パール姫","スイート姫","フェアリー姫"], s2: ["スタードレス姫","クリスタル姫","ロイヤルローズ","ムーンプリンセス","オーロラ姫"], s3: ["星降りの女王","永遠のプリンセス","太陽のクイーン"], plus: ["天界の超女王","奇跡の聖姫"] },
+    { id: 9, name: "王子系", short: "王子", color: "#FACC15", base: ["リトルプリンス","ソード坊","ライトナイト","クラウン子","スカイ王子","ブレイブ仔","サン王子","スタープリンス","ガード王子","ロイヤル坊"], s2: ["黄金の騎士","シャイニング王子","天空の剣士","プラチナプリンス","アークナイト"], s3: ["銀河の皇子","伝説の聖王","光輝のエンペラー"], plus: ["星界の超皇子","神剣の覇王"] },
+    { id: 10, name: "重機・乗り物系", short: "重機・乗物", color: "#F59E0B", base: ["チビショベル","ミニダンプ","コクレーン","ブル仔","ロケット丸","トレイン子","パトカー坊","ドーザー仔","ミキサー丸","ヘリコ仔"], s2: ["パワーダンプ","ハイドロショベル","メガクレーン","超特急トレイン","スターロケット"], s3: ["超重機タイタン","キングドーザー","銀河重機帝"], plus: ["神機ゴッド重機","宇宙開拓タイタン"] },
+    { id: 11, name: "恐竜・古代系", short: "恐竜・古代", color: "#84CC16", base: ["コティラノ","トリケラ仔","プテラ丸","ステゴ坊","ブラキオ子","アンキロ仔","マンモス坊","アンモ子","古代ゴーレム","ラプトル仔"], s2: ["アーマーレックス","サンダートリケラ","スカイプテラ","アイアンマンモス","古代守護神"], s3: ["キングレックス","太古の覇王","超古代ゴッド"], plus: ["始原の恐竜神","天地創造レックス"] },
+    { id: 12, name: "動物・ペット系", short: "動物・ペット", color: "#34D399", base: ["コイヌ","ニャン丸","コライオン","ペン太","フクロウ子","カワウソ丸","シバっこ","キツネ仔","ゾウさん","イルカ仔"], s2: ["疾走ハスキー","ゴールデンライオン","キングペンギン","幻の白狐","オーシャンイルカ"], s3: ["神獣フェンリル","百獣の王ライオン","聖なる白虎"], plus: ["天翔ける神獣","万物の獣王"] },
+    { id: 13, name: "スイーツ・食べ物系", short: "スイーツ", color: "#FB7185", base: ["プリまる","もちだんご","チョコ坊","ケーキ子","おにぎり丸","フルーツ仔","たいやき坊","カレー子","クッキー","メロン仔"], s2: ["フルーツパフェ","ロイヤルケーキ","特上おにぎり","特製カレー王","チョコキャッスル"], s3: ["伝説のスイーツ王","極上のグルメ神","黄金パフェ帝"], plus: ["甘味の超神","美食の銀河王"] },
+    { id: 14, name: "宇宙・SF系", short: "宇宙・SF", color: "#818CF8", base: ["ホシノ子","UFO丸","エイリアン仔","コスモ坊","プラネット","レーザー子","メテオ丸","オービット","ネビュラ仔","ワープ坊"], s2: ["ギャラクシー","スターシップ","ネビュラナイト","コスモレンジャー","プラネットコア"], s3: ["コスモスター","銀河の支配者","超時空コマンダー"], plus: ["宇宙創造神","無限銀河の王"] },
+    { id: 15, name: "妖精・神話・伝説系", short: "妖精・伝説", color: "#2DD4BF", base: ["ヒカリの妖精","ユニコーン仔","フェニックス雛","ルーン精霊","ドラゴン仔","ペガサス仔","セイレーン","セレスティア","ミスリル精霊","アーク仔"], s2: ["ルミナス精霊","天空ユニコーン","炎翼フェニックス","聖なるドラゴン","アークペガサス"], s3: ["創世の竜神","不死鳥エンペラー","神話の最高神"], plus: ["超越の竜帝","永遠の神話神"] },
+    { id: 16, name: "おばけ・ホラーコミカル系", short: "おばけ", color: "#C084FC", base: ["ゆらおばけ","びっくり坊","マミー子","フランケン仔","カゲおばけ","オバQ丸","パンプキン","ゴースト仔","ヨレヨレ","ヘンテコ霊"], s2: ["びっくりゴースト","ファントムマミー","メガフランケン","ドタバタ怪奇","シャドウキング"], s3: ["大笑いの怪奇王","超おばけ帝","ミラクルゴースト"], plus: ["爆笑の超怪奇神","幻惑の霊王"] }
+  ];
+
+  const ALL_800 = [];
+  for (let fIdx = 0; fIdx < FAMILIES.length; fIdx++) {
+    const fam = FAMILIES[fIdx];
+    for (let s = 1; s <= 50; s++) {
+      const id = fIdx * 50 + s;
+      const bName = fam.base[(s - 1) % fam.base.length];
+      const suffix = s > fam.base.length ? ` ${["α","β","γ","EX"][Math.floor((s - 1) / fam.base.length) - 1] || ""}` : "";
+      const name = `${bName}${suffix}`;
+      const isRigExclusive = (s % 10 === 0) || (fIdx === 9 && s <= 8);
+      const evoType = (s % 3 === 0) ? "item" : ((s % 3 === 1) ? "level" : "pure");
+      const isMysteryHidden = (s === 50) || (s === 25 && fIdx % 2 === 0);
+      ALL_800.push({
+        id,
+        code: `HG-${String(id).padStart(3, "0")}`,
+        familyId: fam.id,
+        familyName: fam.name,
+        familyShort: fam.short,
+        color: fam.color,
+        name,
+        stage2: fam.s2[(s - 1) % fam.s2.length],
+        stage3: fam.s3[(s - 1) % fam.s3.length],
+        plusAlpha: fam.plus[(s - 1) % fam.plus.length],
+        isRigExclusive,
+        evoType,
+        isMysteryHidden,
+        sourceHint: isRigExclusive ? "重機カンパニー限定（ミッション特権・高評価）" : "重機カンパニー＆全モード共通（特権・育成）",
+        evoHint: evoType === "item"
+          ? "進化アイテム（超合金コア・黄金ギア）＋育成で進化"
+          : (evoType === "level" ? "レベルアップ＆凸進行で3段階＋α進化" : "進化のみ純粋成長ルート（育成で解放）")
+      });
+    }
+  }
+
+  const MISSIONS = [];
+  const areaNames = [
+    "ルーキー現場（基本マスター編）",
+    "パワーアップ＆整地・お宝編",
+    "難所・巨大ターゲット・コンボ編",
+    "マスター現場・超チャレンジ編"
+  ];
+  for (let i = 1; i <= 100; i++) {
+    const areaIdx = i <= 20 ? 0 : (i <= 50 ? 1 : (i <= 80 ? 2 : 3));
+    const targetCount = 4 + Math.floor(i / 6);
+    const timeLimit = Math.max(35, 55 - Math.floor(i / 12) * 3);
+    const modeKind = i <= 20 ? "dig_haul" : (i <= 50 ? "gold_rush" : (i <= 80 ? "heavy_rock" : "master_mix"));
+    const rewardCharId = ((i * 7) % 800) + 1;
+    MISSIONS.push({
+      no: i,
+      title: `M${String(i).padStart(2, "0")}: ${areaIdx === 0 ? "現場デビュー" : areaIdx === 1 ? "整地＆お宝" : areaIdx === 2 ? "巨大岩突破" : "超マスター"}#${i}`,
+      area: areaNames[areaIdx],
+      desc: modeKind === "gold_rush"
+        ? `黄金ブロック＆資材を${targetCount}個集めよう！`
+        : (modeKind === "heavy_rock" ? `巨大ターゲットを${targetCount}個運び出そう！` : `土砂・資材を${targetCount}個トラックへ運ぼう！`),
+      targetCount,
+      timeLimit,
+      modeKind,
+      coinReward: 60 + i * 12,
+      expReward: 40 + i * 8,
+      rewardCharId
+    });
+  }
+
+  const HUB_10_MODES = [
+    { no: 1, name: "重機カンパニー育成＆ミッション", ready: true, desc: "100ミッション・3段階＋α進化・凸・親子協力＆反転" },
+    { no: 2, name: "食堂ランクアップ＆スピード調理", ready: false, desc: "注文クリアで店ランク＆キャラ進化・クリア特権" },
+    { no: 3, name: "ぷにぷに連鎖＆エナジー進化パズル", ready: false, desc: "連鎖でエナジーチャージ＆進化・共通図鑑連動" },
+    { no: 4, name: "探検隊レベルアップ＆秘境ダンジョン", ready: false, desc: "モンスター捕獲＆仲間化・3段階＋α育成" },
+    { no: 5, name: "バンド育成リズム＆ライブステージ", ready: false, desc: "リズムコンボで演奏レベル＆姿進化" },
+    { no: 6, name: "お宝ハンター＆スコアアタック", ready: false, desc: "お宝回収＆フィーバーで武器・キャラ強化" },
+    { no: 7, name: "バウンド砲台ブロック崩し", ready: false, desc: "ブロック破壊＆コンボで弾とキャラ進化" },
+    { no: 8, name: "名探偵かくれんぼ＆捜査ランク", ready: false, desc: "発見スピードで捜査レベル＆特権獲得" },
+    { no: 9, name: "記憶力マスター＆集中力バトル", ready: false, desc: "連続正解で覚醒レベル＆進化解放" },
+    { no: 10, name: "クレーンキャッチャー工場＆図鑑進化", ready: false, desc: "景品ゲット＆進化アイテム・限定キャラ獲得" }
+  ];
+
+  const RIG_COLORS = ["#F59E0B", "#EF4444", "#38BDF8", "#22C55E", "#E2E8F0", "#D4AF37"];
+  const STAGE_NAMES = ["第1形態", "第2形態", "第3形態", "＋α 超覚醒"];
+
+  function defaultState() {
+    const zukanMap = {};
+    [1, 10, 451].forEach(id => {
+      zukanMap[id] = { owned: true, lv: 1, totsu: 0, stage: 1 };
+    });
+    return {
+      coins: 240,
+      exp: 80,
+      currentMission: 1,
+      missionClears: {},
+      rig: { lv: 1, stage: 1, totsu: 0, color: "#F59E0B", riderCharId: 1 },
+      materials: { core: 1, gear: 2 },
+      zukan: zukanMap,
+      activeCharId: 1,
+      customChars: [],
+      roomCode: "7429",
+      onlineMode: null
+    };
+  }
+
+  let state = loadState();
+  function loadState() {
+    try {
+      const raw = localStorage.getItem(STORAGE_KEY);
+      if (!raw) return defaultState();
+      const parsed = JSON.parse(raw);
+      return Object.assign(defaultState(), parsed, {
+        rig: Object.assign(defaultState().rig, parsed.rig || {}),
+        materials: Object.assign(defaultState().materials, parsed.materials || {}),
+        zukan: Object.assign(defaultState().zukan, parsed.zukan || {})
+      });
+    } catch (e) {
+      return defaultState();
+    }
+  }
+
+  function autoSave(reasonLabel) {
+    try {
+      localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+      const badge = document.getElementById("saveBadge");
+      if (badge) {
+        badge.textContent = reasonLabel ? `保存済(${reasonLabel})` : "自動保存ON";
+        badge.classList.add("saving");
+        clearTimeout(autoSave._t);
+        autoSave._t = setTimeout(() => {
+          badge.classList.remove("saving");
+          badge.textContent = "自動保存ON";
+        }, 900);
+      }
+    } catch (e) {}
+  }
+
+  let toastTimer = null;
+  function showToast(msg) {
+    const el = document.getElementById("toastBox");
+    el.textContent = msg;
+    el.classList.add("show");
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(() => el.classList.remove("show"), 2200);
+  }
+
+  window.switchTab = function(tabName) {
+    document.querySelectorAll(".nav-btn").forEach(b => b.classList.toggle("active", b.dataset.tab === tabName));
+    document.querySelectorAll(".panel").forEach(p => p.classList.toggle("active", p.id === `panel-${tabName}`));
+    if (tabName === "garage") renderGarage();
+    if (tabName === "zukan") renderZukan();
+    if (tabName === "hub") renderHub();
+    if (tabName === "draw") render25DPreview();
+    autoSave("画面切替");
+  };
+
+  function refreshHUD() {
+    document.getElementById("hudCoins").textContent = state.coins.toLocaleString();
+    document.getElementById("hudExp").textContent = state.exp.toLocaleString();
+    const ownedCount = Object.values(state.zukan).filter(v => v && v.owned).length + state.customChars.length;
+    document.getElementById("hudZukan").textContent = `${ownedCount}/800`;
+  }
+
+  const siteCanvas = document.getElementById("siteCanvas");
+  const sctx = siteCanvas.getContext("2d");
+  const game = {
+    missionNo: state.currentMission || 1,
+    collected: 0,
+    timeLeft: 45,
+    rigX: 160,
+    rigY: 330,
+    carrying: null,
+    digProgress: 0,
+    boostEnergy: 100,
+    boostActive: false,
+    ruleFlipped: false,
+    targets: [],
+    particles: [],
+    eventNote: "通常現場",
+    lastTick: performance.now(),
+    finished: false,
+    keys: { left: false, right: false, action: false, boost: false }
+  };
+
+  function getMissionDef(no) {
+    return MISSIONS.find(m => m.no === no) || MISSIONS[0];
+  }
+
+  function initMission(no) {
+    const m = getMissionDef(no);
+    game.missionNo = m.no;
+    state.currentMission = m.no;
+    game.collected = 0;
+    game.timeLeft = m.timeLimit;
+    game.rigX = 150;
+    game.rigY = 335;
+    game.carrying = null;
+    game.digProgress = 0;
+    game.boostEnergy = 100;
+    game.boostActive = false;
+    game.ruleFlipped = false;
+    game.finished = false;
+    game.particles = [];
+    game.eventNote = state.onlineMode === "coop" ? "🤝 親子協力ブースト中" : (state.onlineMode === "flip" ? "⚔️ 後半ルール反転あり" : "通常現場");
+    const spawnTotal = m.targetCount + 4;
+    game.targets = [];
+    for (let i = 0; i < spawnTotal; i++) {
+      const isGold = m.modeKind === "gold_rush" || (i % 3 === 0);
+      const isHeavy = m.modeKind === "heavy_rock" && i % 2 === 0;
+      game.targets.push({
+        id: i,
+        x: 260 + i * 75 + (i % 2) * 20,
+        y: 355,
+        kind: isGold ? "gold" : (isHeavy ? "heavy" : "soil"),
+        value: isGold ? 2 : (isHeavy ? 2 : 1),
+        collected: false
+      });
+    }
+    document.getElementById("mTitle").textContent = m.title;
+    document.getElementById("mDesc").textContent = m.desc;
+    document.getElementById("mEventBadge").textContent = game.eventNote;
+    updateMissionUI();
+    renderMissionGrid();
+    autoSave("ミッション開始");
+  }
+
+  function updateMissionUI() {
+    const m = getMissionDef(game.missionNo);
+    const pct = Math.min(100, Math.round((game.collected / m.targetCount) * 100));
+    document.getElementById("mProgressFill").style.width = `${pct}%`;
+    document.getElementById("mProgressLabel").textContent = `${game.collected} / ${m.targetCount}`;
+    document.getElementById("mTimer").textContent = `⏱ ${Math.max(0, Math.ceil(game.timeLeft))}s`;
+    if (game.ruleFlipped) {
+      document.getElementById("mEventBadge").textContent = "🔄 ルール反転！お宝2倍＆逆転タイム";
+      document.getElementById("mEventBadge").style.background = "rgba(251, 113, 133, 0.25)";
+      document.getElementById("mEventBadge").style.color = "#FDA4AF";
+    }
+  }
+
+  function spawnParticles(x, y, color, count) {
+    for (let i = 0; i < count; i++) {
+      game.particles.push({
+        x, y,
+        vx: (Math.random() - 0.5) * 180,
+        vy: -40 - Math.random() * 140,
+        life: 0.45 + Math.random() * 0.3,
+        color,
+        r: 3 + Math.random() * 4
+      });
+    }
+  }
+
+  function stepGame(dt) {
+    if (game.finished) return;
+    const m = getMissionDef(game.missionNo);
+    game.timeLeft -= dt;
+    if (!game.ruleFlipped && game.timeLeft <= m.timeLimit * 0.5 && (state.onlineMode === "flip" || m.no >= 75)) {
+      game.ruleFlipped = true;
+      showToast("🔄 後半ルール反転！黄金ボーナス発生！");
+    }
+    if (game.timeLeft <= 0) {
+      game.timeLeft = 0;
+      finishMission(false);
+      return;
+    }
+    if (game.keys.boost && game.boostEnergy > 5) {
+      game.boostActive = true;
+      game.boostEnergy = Math.max(0, game.boostEnergy - dt * 38);
+    } else {
+      game.boostActive = false;
+      game.boostEnergy = Math.min(100, game.boostEnergy + dt * 18);
+    }
+    const baseSpeed = 165 + state.rig.lv * 10 + state.rig.totsu * 14 + (state.onlineMode === "coop" ? 25 : 0);
+    const speed = game.boostActive ? baseSpeed * 1.45 : baseSpeed;
+    let dir = 0;
+    if (game.keys.left) dir -= 1;
+    if (game.keys.right) dir += 1;
+    if (game.ruleFlipped && state.onlineMode === "flip") dir = -dir;
+    game.rigX = Math.max(55, Math.min(745, game.rigX + dir * speed * dt));
+
+    if (game.keys.action) {
+      if (!game.carrying) {
+        const nearest = game.targets.find(t => !t.collected && Math.abs(t.x - game.rigX) < 48);
+        if (nearest) {
+          const digPower = 1.6 + state.rig.lv * 0.25 + state.rig.stage * 0.4 + (game.boostActive ? 1.2 : 0);
+          game.digProgress += digPower * dt;
+          if (Math.random() < 0.35) spawnParticles(nearest.x, nearest.y - 10, nearest.kind === "gold" ? "#FACC15" : "#D97706", 2);
+          if (game.digProgress >= 0.45) {
+            game.digProgress = 0;
+            nearest.collected = true;
+            game.carrying = nearest;
+            spawnParticles(game.rigX, game.rigY - 20, "#38BDF8", 6);
+          }
+        }
+      } else if (game.rigX < 195) {
+        const mult = (game.ruleFlipped ? 2 : 1) + (state.rig.stage >= 3 ? 1 : 0);
+        const gain = game.carrying.value * mult;
+        game.collected += gain;
+        spawnParticles(110, 315, "#22C55E", 10);
+        showToast(`+${gain} 集荷！（合計 ${game.collected}/${m.targetCount}）`);
+        game.carrying = null;
+        if (game.collected >= m.targetCount) {
+          finishMission(true);
+          return;
+        }
+      }
+    } else {
+      game.digProgress = Math.max(0, game.digProgress - dt * 2);
+    }
+
+    game.particles = game.particles.filter(p => {
+      p.x += p.vx * dt;
+      p.y += p.vy * dt;
+      p.vy += 320 * dt;
+      p.life -= dt;
+      return p.life > 0;
+    });
+    updateMissionUI();
+  }
+
+  function finishMission(won) {
+    if (game.finished) return;
+    game.finished = true;
+    const m = getMissionDef(game.missionNo);
+    if (!won) {
+      showToast("⏱ タイムアップ！「おたすけ」や再挑戦でクリアしよう！");
+      autoSave("タイムアップ");
+      return;
+    }
+    const stars = game.timeLeft >= m.timeLimit * 0.35 ? 3 : (game.timeLeft >= m.timeLimit * 0.12 ? 2 : 1);
+    const prev = state.missionClears[m.no];
+    if (!prev || stars > prev.stars) state.missionClears[m.no] = { stars, bestTime: Math.ceil(game.timeLeft) };
+    const coinGain = m.coinReward + stars * 25 + state.rig.totsu * 15;
+    const expGain = m.expReward + stars * 15;
+    state.coins += coinGain;
+    state.exp += expGain;
+    const grantedChar = ALL_800[m.rewardCharId - 1] || ALL_800[0];
+    if (!state.zukan[grantedChar.id]) {
+      state.zukan[grantedChar.id] = { owned: true, lv: 1, totsu: 0, stage: 1 };
+    } else {
+      state.zukan[grantedChar.id].owned = true;
+      state.zukan[grantedChar.id].totsu = Math.min(5, (state.zukan[grantedChar.id].totsu || 0) + 1);
+    }
+    if (state.currentMission === m.no && m.no < 100) state.currentMission = m.no + 1;
+    refreshHUD();
+    renderMissionGrid();
+    autoSave(`M${m.no}クリア`);
+    openClearModal(m, stars, coinGain, expGain, grantedChar);
+  }
+
+  function openClearModal(m, stars, coinGain, expGain, charObj) {
+    const body = document.getElementById("charModalBody");
+    body.innerHTML = `
+      <div style="text-align:center;">
+        <div style="font-size:12px; color:var(--gold-light); font-weight:800;">🎉 ミッションクリア！</div>
+        <h3 style="margin:4px 0; font-size:18px;">${m.title}</h3>
+        <div style="font-size:22px; color:#FACC15; margin:6px 0;">${"★".repeat(stars)}${"☆".repeat(3 - stars)}</div>
+        <div style="background:#071120; border-radius:12px; padding:10px; margin:10px 0; font-size:12px; line-height:1.7;">
+          <div>獲得コイン：<strong>+${coinGain}</strong> ／ 経験値：<strong>+${expGain}</strong></div>
+          <div>クリア特権キャラ：<strong>${charObj.name}</strong>（${charObj.familyName}）</div>
+        </div>
+        <div style="display:flex; gap:8px; justify-content:center; flex-wrap:wrap;">
+          <button class="btn btn-sm btn-cyan" onclick="switchToGrantedChar(${charObj.id})">⚡ このキャラに変えて育てる</button>
+          <button class="btn btn-sm btn-green" onclick="goNextMissionFromModal(${m.no})">▶ 次のミッションへ</button>
+          <button class="btn btn-sm btn-secondary" onclick="closeModal()">閉じる</button>
+        </div>
+      </div>
+    `;
+    document.getElementById("charModal").classList.add("open");
+  }
+
+  window.switchToGrantedChar = function(charId) {
+    state.activeCharId = charId;
+    state.rig.riderCharId = charId;
+    closeModal();
+    autoSave("特権キャラ切替");
+    switchTab("garage");
+    showToast("✨ 特権キャラに切り替えました！育成・進化できます");
+  };
+
+  window.goNextMissionFromModal = function(currentNo) {
+    closeModal();
+    initMission(Math.min(100, currentNo + 1));
+  };
+
+  window.restartCurrentMission = function() {
+    initMission(game.missionNo);
+    showToast("↻ 現場をリセットしました");
+  };
+
+  window.triggerHelpMode = function() {
+    const m = getMissionDef(game.missionNo);
+    game.timeLeft += 15;
+    game.collected = Math.min(m.targetCount, game.collected + 1);
+    state.coins += 20;
+    refreshHUD();
+    updateMissionUI();
+    autoSave("おたすけ発動");
+    showToast("🛟 おたすけ発動！＋15秒＆資材＋1");
+    if (game.collected >= m.targetCount) finishMission(true);
+  };
+
+  window.jumpToNextMission = function() {
+    initMission(state.currentMission || 1);
+    showToast(`▶ M${String(state.currentMission).padStart(2, "0")} から再開！`);
+  };
+
+  window.openExpansionModal = function() {
+    const body = document.getElementById("charModalBody");
+    body.innerHTML = `
+      <h3 style="margin-top:0; color:var(--gold-light);">➕ アップデート拡張枠（101以降・イベント）</h3>
+      <p style="font-size:12px; color:#CBD5E1; line-height:1.6;">
+        現在は<strong>全100ミッション</strong>が搭載されています。将来のアップデートでは、101以降の追加パックや季節イベント・親子高難度ステージを同じデータ配列へ追加できます。
+      </p>
+      <div style="text-align:right;"><button class="btn btn-sm" onclick="closeModal()">了解</button></div>
+    `;
+    document.getElementById("charModal").classList.add("open");
+  };
+
+  function drawRigOnContext(ctx, x, y, scale, stage, color, boost) {
+    ctx.save();
+    ctx.translate(x, y);
+    ctx.scale(scale, scale);
+    ctx.fillStyle = "rgba(0,0,0,0.45)";
+    ctx.beginPath();
+    ctx.ellipse(0, 26, 46, 9, 0, 0, Math.PI * 2);
+    ctx.fill();
+    if (stage >= 4) {
+      ctx.strokeStyle = "rgba(250, 204, 21, 0.85)";
+      ctx.lineWidth = 3;
+      ctx.beginPath();
+      ctx.arc(0, -4, 48, 0, Math.PI * 2);
+      ctx.stroke();
+    }
+    ctx.fillStyle = "#1E293B";
+    ctx.beginPath();
+    ctx.roundRect(-36, 10, 72, 16, 8);
+    ctx.fill();
+    ctx.strokeStyle = "#64748B";
+    ctx.lineWidth = 2;
+    ctx.stroke();
+    ctx.fillStyle = color;
+    ctx.beginPath();
+    ctx.roundRect(-28, -14, 54, 26, 6);
+    ctx.fill();
+    ctx.strokeStyle = "#0F172A";
+    ctx.lineWidth = 2;
+    ctx.stroke();
+    ctx.fillStyle = "#BAE6FD";
+    ctx.fillRect(-14, -26, 22, 13);
+    ctx.strokeRect(-14, -26, 22, 13);
+    if (stage >= 2) {
+      ctx.fillStyle = "#D4AF37";
+      ctx.fillRect(-24, -18, 10, 6);
+    }
+    const armReach = stage >= 3 ? 44 : 30;
+    ctx.strokeStyle = "#FACC15";
+    ctx.lineWidth = stage >= 3 ? 6 : 4;
+    ctx.beginPath();
+    ctx.moveTo(24, -6);
+    ctx.lineTo(24 + armReach * 0.7, -26);
+    ctx.lineTo(24 + armReach, 4);
+    ctx.stroke();
+    if (boost) {
+      ctx.fillStyle = "#FB7185";
+      ctx.beginPath();
+      ctx.moveTo(-36, 0);
+      ctx.lineTo(-56, -8);
+      ctx.lineTo(-50, 0);
+      ctx.lineTo(-58, 9);
+      ctx.closePath();
+      ctx.fill();
+    }
+    ctx.restore();
+  }
+
+  function renderSiteCanvas() {
+    const w = siteCanvas.width;
+    const h = siteCanvas.height;
+    sctx.clearRect(0, 0, w, h);
+    const sky = sctx.createLinearGradient(0, 0, 0, 310);
+    sky.addColorStop(0, game.ruleFlipped ? "#3B0D24" : "#0F294A");
+    sky.addColorStop(1, game.ruleFlipped ? "#701A45" : "#1E4976");
+    sctx.fillStyle = sky;
+    sctx.fillRect(0, 0, w, 310);
+    sctx.fillStyle = "#3E2723";
+    sctx.fillRect(0, 355, w, h - 355);
+    sctx.fillStyle = "#5D4037";
+    sctx.fillRect(0, 350, w, 10);
+    sctx.fillStyle = "rgba(34, 197, 94, 0.18)";
+    sctx.fillRect(25, 290, 165, 62);
+    sctx.strokeStyle = "#22C55E";
+    sctx.setLineDash([6, 4]);
+    sctx.strokeRect(25, 290, 165, 62);
+    sctx.setLineDash([]);
+    sctx.fillStyle = "#86EFAC";
+    sctx.font = "bold 13px sans-serif";
+    sctx.fillText("🚚 集荷ゾーン", 58, 312);
+
+    for (const t of game.targets) {
+      if (t.collected) continue;
+      sctx.save();
+      sctx.translate(t.x, t.y);
+      sctx.fillStyle = t.kind === "gold" ? "#FACC15" : (t.kind === "heavy" ? "#94A3B8" : "#A16207");
+      const r = t.kind === "heavy" ? 20 : 14;
+      sctx.beginPath();
+      sctx.arc(0, -r + 6, r, 0, Math.PI * 2);
+      sctx.fill();
+      sctx.strokeStyle = "#FEF08A";
+      sctx.lineWidth = t.kind === "gold" ? 2.5 : 1;
+      sctx.stroke();
+      sctx.restore();
+    }
+
+    drawRigOnContext(sctx, game.rigX, game.rigY, 1.05, state.rig.stage, state.rig.color, game.boostActive);
+
+    if (game.carrying) {
+      sctx.fillStyle = game.carrying.kind === "gold" ? "#FACC15" : "#38BDF8";
+      sctx.beginPath();
+      sctx.arc(game.rigX + 24, game.rigY - 38, 12, 0, Math.PI * 2);
+      sctx.fill();
+    }
+
+    for (const p of game.particles) {
+      sctx.globalAlpha = Math.max(0, p.life * 1.5);
+      sctx.fillStyle = p.color;
+      sctx.beginPath();
+      sctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
+      sctx.fill();
+    }
+    sctx.globalAlpha = 1;
+  }
+
+  function gameLoop(now) {
+    const dt = Math.min(0.05, (now - game.lastTick) / 1000);
+    game.lastTick = now;
+    if (document.getElementById("panel-site").classList.contains("active")) {
+      stepGame(dt);
+      renderSiteCanvas();
+    }
+    requestAnimationFrame(gameLoop);
+  }
+
+  function bindHoldButton(id, keyName) {
+    const el = document.getElementById(id);
+    if (!el) return;
+    const press = (e) => { e.preventDefault(); game.keys[keyName] = true; el.classList.add("pressed"); };
+    const release = (e) => { e.preventDefault(); game.keys[keyName] = false; el.classList.remove("pressed"); };
+    el.addEventListener("pointerdown", press);
+    el.addEventListener("pointerup", release);
+    el.addEventListener("pointerleave", release);
+    el.addEventListener("pointercancel", release);
+  }
+  bindHoldButton("btnLeft", "left");
+  bindHoldButton("btnRight", "right");
+  bindHoldButton("btnAction", "action");
+  bindHoldButton("btnBoost", "boost");
+
+  window.addEventListener("keydown", (e) => {
+    if (e.key === "ArrowLeft" || e.key === "a" || e.key === "A") game.keys.left = true;
+    if (e.key === "ArrowRight" || e.key === "d" || e.key === "D") game.keys.right = true;
+    if (e.key === " " || e.key === "Enter") game.keys.action = true;
+    if (e.key === "Shift") game.keys.boost = true;
+  });
+  window.addEventListener("keyup", (e) => {
+    if (e.key === "ArrowLeft" || e.key === "a" || e.key === "A") game.keys.left = false;
+    if (e.key === "ArrowRight" || e.key === "d" || e.key === "D") game.keys.right = false;
+    if (e.key === " " || e.key === "Enter") game.keys.action = false;
+    if (e.key === "Shift") game.keys.boost = false;
+  });
+
+  function renderMissionGrid() {
+    const grid = document.getElementById("missionGrid");
+    grid.innerHTML = "";
+    let clearedCount = 0;
+    let totalStars = 0;
+    MISSIONS.forEach(m => {
+      const rec = state.missionClears[m.no];
+      if (rec && rec.stars > 0) { clearedCount++; totalStars += rec.stars; }
+      const div = document.createElement("div");
+      div.className = "m-tile" + (m.no === game.missionNo ? " current" : "") + (rec ? " cleared" : "");
+      div.innerHTML = `<div>M${String(m.no).padStart(2, "0")}</div><div class="m-stars">${rec ? "★".repeat(rec.stars) : "・"}</div>`;
+      div.onclick = () => { initMission(m.no); showToast(`${m.title} を開始`); };
+      grid.appendChild(div);
+    });
+    document.getElementById("clearCountStat").textContent = `${clearedCount} / 100`;
+    document.getElementById("starTotalStat").textContent = `${totalStars}`;
+  }
+
+  window.upgradeRigLevel = function() {
+    if (state.coins < 100) { showToast("🪙 コインが足りません（100コイン必要）"); return; }
+    state.coins -= 100;
+    state.rig.lv += 1;
+    refreshHUD();
+    renderGarage();
+    autoSave("重機LvUP");
+    showToast(`⛏️ 重機レベルが Lv.${state.rig.lv} にアップ！`);
+  };
+
+  window.evolveRig = function() {
+    const st = state.rig.stage;
+    if (st >= 4) { showToast("✨ すでに最高形態（＋α 超覚醒）です！"); return; }
+    if (st === 1 && state.rig.lv < 2) { showToast("第2形態へは Lv.2 以上が必要です"); return; }
+    if (st === 2 && state.rig.lv < 4) { showToast("第3形態へは Lv.4 以上が必要です"); return; }
+    if (st === 3) {
+      if (state.materials.core < 1 && state.rig.totsu < 2) {
+        showToast("＋α 超覚醒には「超合金コア1個」か「凸2以上」が必要です");
+        return;
+      }
+      if (state.materials.core >= 1) state.materials.core -= 1;
+    }
+    state.rig.stage += 1;
+    refreshHUD();
+    renderGarage();
+    autoSave("重機進化");
+    showToast(`🧬 進化達成！「${STAGE_NAMES[state.rig.stage - 1]}」へ突入！`);
+  };
+
+  window.totsuRig = function() {
+    if (state.rig.totsu >= 5) { showToast("💎 限界突破（凸5）MAXです！"); return; }
+    if (state.materials.core >= 1) state.materials.core -= 1;
+    else if (state.coins >= 300) state.coins -= 300;
+    else { showToast("コア1個 または 300コインが必要です"); return; }
+    state.rig.totsu += 1;
+    refreshHUD();
+    renderGarage();
+    autoSave("限界突破");
+    showToast(`💎 限界突破（凸${state.rig.totsu}）達成！`);
+  };
+
+  window.recycleMaterials = function() {
+    if (state.materials.gear >= 2) {
+      state.materials.gear -= 2;
+      state.materials.core += 1;
+      renderGarage();
+      autoSave("素材変換");
+      showToast("♻️ 黄金ギア2個 → 超合金コア1個に変換！");
+    } else if (state.coins >= 150) {
+      state.coins -= 150;
+      state.materials.gear += 2;
+      refreshHUD();
+      renderGarage();
+      autoSave("ギア補充");
+      showToast("⚙️ 150コインで黄金ギア2個を精製！");
+    } else {
+      showToast("変換に必要な素材・コインが足りません");
+    }
+  };
+
+  function renderGarage() {
+    const st = state.rig.stage;
+    const stageRigNames = ["チビショベル", "パワーダンプ", "超重機タイタン", "神機ゴッド重機【＋α】"];
+    document.getElementById("rigStageBadge").textContent = STAGE_NAMES[st - 1];
+    document.getElementById("rigNameDisplay").textContent = stageRigNames[st - 1];
+    const activeCh = ALL_800[state.activeCharId - 1] || ALL_800[0];
+    document.getElementById("rigSubDisplay").textContent = `Lv.${state.rig.lv} ｜ 凸：${state.rig.totsu}回 ｜ 相棒：${activeCh.name}`;
+    document.getElementById("rigLvVal").textContent = state.rig.lv;
+    document.getElementById("evoStageLabel").textContent = `${st}/4`;
+    document.getElementById("totsuVal").textContent = state.rig.totsu;
+    document.getElementById("itemInventoryText").textContent = `超合金コア: ${state.materials.core} ｜ 黄金ギア: ${state.materials.gear}`;
+    const evoReq = document.getElementById("evoReqText");
+    if (st === 1) evoReq.textContent = "次の進化：Lv.2で第2形態へ進化可能";
+    else if (st === 2) evoReq.textContent = "次の進化：Lv.4で第3形態へ進化可能";
+    else if (st === 3) evoReq.textContent = "次の進化：超合金コア1個(または凸2)で＋α覚醒！";
+    else evoReq.textContent = "最高形態（＋α 超覚醒）到達済み！";
+
+    const dots = document.getElementById("colorDots");
+    dots.innerHTML = "";
+    RIG_COLORS.forEach(col => {
+      const b = document.createElement("button");
+      b.className = "color-dot" + (state.rig.color === col ? " selected" : "");
+      b.style.background = col;
+      b.onclick = () => { state.rig.color = col; renderGarage(); autoSave("車体カラー変更"); };
+      dots.appendChild(b);
+    });
+
+    const pCanvas = document.getElementById("rigPreviewCanvas");
+    const pctx = pCanvas.getContext("2d");
+    pctx.clearRect(0, 0, pCanvas.width, pCanvas.height);
+    drawRigOnContext(pctx, 105, 92, 1.35, st, state.rig.color, st >= 4);
+  }
+
+  let selectedFamilyId = 0;
+  let ownershipFilter = "all";
+
+  window.setOwnershipFilter = function(mode) {
+    ownershipFilter = mode;
+    document.getElementById("filterAll").classList.toggle("active", mode === "all");
+    document.getElementById("filterOwned").classList.toggle("active", mode === "owned");
+    document.getElementById("filterRigOnly").classList.toggle("active", mode === "rig");
+    renderZukan();
+  };
+
+  function renderFamilyFilterBar() {
+    const bar = document.getElementById("familyFilterBar");
+    bar.innerHTML = "";
+    const allChip = document.createElement("button");
+    allChip.className = "chip" + (selectedFamilyId === 0 ? " active" : "");
+    allChip.textContent = "全16系統(800)";
+    allChip.onclick = () => { selectedFamilyId = 0; renderFamilyFilterBar(); renderZukan(); };
+    bar.appendChild(allChip);
+    FAMILIES.forEach(f => {
+      const ch = document.createElement("button");
+      ch.className = "chip" + (selectedFamilyId === f.id ? " active" : "");
+      ch.textContent = `${f.id}.${f.short}`;
+      ch.onclick = () => { selectedFamilyId = f.id; renderFamilyFilterBar(); renderZukan(); };
+      bar.appendChild(ch);
+    });
+  }
+
+  function renderZukan() {
+    renderFamilyFilterBar();
+    const grid = document.getElementById("zukanGrid");
+    grid.innerHTML = "";
+    const ownedCount = Object.values(state.zukan).filter(v => v && v.owned).length;
+    document.getElementById("zukanSummaryBadge").textContent = `所持: ${ownedCount} / 800`;
+    const list = ALL_800.filter(item => {
+      if (selectedFamilyId && item.familyId !== selectedFamilyId) return false;
+      const rec = state.zukan[item.id];
+      const isOwned = !!(rec && rec.owned);
+      if (ownershipFilter === "owned" && !isOwned) return false;
+      if (ownershipFilter === "rig" && !item.isRigExclusive) return false;
+      return true;
+    }).slice(0, 120);
+
+    list.forEach(item => {
+      const rec = state.zukan[item.id] || { owned: false, lv: 1, totsu: 0, stage: 1 };
+      const isOwned = !!rec.owned;
+      const isActive = state.activeCharId === item.id;
+      const card = document.createElement("div");
+      card.className = "z-card" + (isOwned ? " owned" : "") + (isActive ? " active-char" : "");
+      const displayName = isOwned ? item.name : (item.isMysteryHidden ? "？？？" : `${item.familyShort}シルエット`);
+      const fillStyle = isOwned ? item.color : "#1E293B";
+      const opacityStyle = isOwned ? "1" : "0.45";
+      card.innerHTML = `
+        <div class="z-tag">${item.code}</div>
+        <div class="z-sprite-box">
+          <svg width="52" height="52" viewBox="0 0 60 60" style="opacity:${opacityStyle};">
+            <circle cx="30" cy="32" r="20" fill="${fillStyle}" stroke="#F8FAFC" stroke-width="2" />
+            ${isOwned ? `<circle cx="23" cy="28" r="3" fill="#0A192F"/><circle cx="37" cy="28" r="3" fill="#0A192F"/><path d="M24 37 Q30 42 36 37" stroke="#0A192F" stroke-width="2.5" fill="none"/>` : `<text x="30" y="37" text-anchor="middle" fill="#94A3B8" font-size="16" font-weight="bold">?</text>`}
+          </svg>
+        </div>
+        <div class="z-name">${displayName}</div>
+        <div class="z-meta">${isOwned ? `Lv.${rec.lv} / 凸${rec.totsu}` : (item.isMysteryHidden ? "超レアお楽しみ" : "ヒントを見る")}</div>
+      `;
+      card.onclick = () => openCharDetailModal(item, rec);
+      grid.appendChild(card);
+    });
+  }
+
+  function openCharDetailModal(item, rec) {
+    const isOwned = !!rec.owned;
+    const body = document.getElementById("charModalBody");
+    body.innerHTML = `
+      <div style="text-align:center;">
+        <div style="font-size:11px; color:var(--gold-light); font-weight:800;">${item.code} ｜ ${item.familyName}</div>
+        <h3 style="margin:4px 0;">${isOwned ? item.name : (item.isMysteryHidden ? "？？？" : "未ゲット（シルエット表示）")}</h3>
+        <div style="background:#071120; border-radius:12px; padding:10px; text-align:left; font-size:12px; line-height:1.65; margin:10px 0;">
+          <div><strong>入手先：</strong>${item.sourceHint}</div>
+          <div><strong>進化条件：</strong>${item.evoHint}</div>
+          <div><strong>進化ライン（3段階＋α）：</strong><br>
+            1段階: ${isOwned ? item.name : "???"} → 2段階: ${isOwned ? item.stage2 : "???"} → 3段階: ${isOwned ? item.stage3 : "???"} → ＋α: ${isOwned ? item.plusAlpha : "？？？"}
+          </div>
+          ${isOwned ? `<div><strong>育成状況：</strong>Lv.${rec.lv} ／ 凸${rec.totsu}回</div>` : ""}
+        </div>
+        <div style="display:flex; gap:8px; justify-content:center; flex-wrap:wrap;">
+          ${isOwned ? `<button class="btn btn-sm btn-cyan" onclick="equipChar(${item.id})">🚜 マイキャラ＆相棒にする</button>` : `<button class="btn btn-sm" onclick="switchTab('site'); closeModal();">🚜 重機現場へ行く</button>`}
+          <button class="btn btn-sm btn-secondary" onclick="closeModal()">閉じる</button>
+        </div>
+      </div>
+    `;
+    document.getElementById("charModal").classList.add("open");
+  }
+
+  window.equipChar = function(charId) {
+    state.activeCharId = charId;
+    state.rig.riderCharId = charId;
+    closeModal();
+    renderZukan();
+    autoSave("マイキャラ変更");
+    showToast("✨ 全モード共通マイキャラに設定しました！");
+  };
+
+  window.closeModal = function() { document.getElementById("charModal").classList.remove("open"); };
+  window.closeModalBackdrop = function(e) { if (e.target.id === "charModal") closeModal(); };
+
+  const drawCanvas = document.getElementById("drawCanvas");
+  const dctx = drawCanvas.getContext("2d");
+  const p25dCanvas = document.getElementById("preview25DCanvas");
+  const ctx25d = p25dCanvas.getContext("2d");
+  let penColor = "#EF4444";
+  let drawing = false;
+  let lastPt = null;
+  dctx.fillStyle = "#FFFFFF";
+  dctx.fillRect(0, 0, drawCanvas.width, drawCanvas.height);
+
+  window.setPenColor = function(col, btnEl) {
+    penColor = col;
+    document.querySelectorAll("#panel-draw .color-dot").forEach(b => b.classList.remove("selected"));
+    if (btnEl) btnEl.classList.add("selected");
+  };
+
+  window.clearDrawCanvas = function() {
+    dctx.fillStyle = "#FFFFFF";
+    dctx.fillRect(0, 0, drawCanvas.width, drawCanvas.height);
+    render25DPreview();
+  };
+
+  function getCanvasPos(canvas, evt) {
+    const rect = canvas.getBoundingClientRect();
+    return {
+      x: (evt.clientX - rect.left) * (canvas.width / rect.width),
+      y: (evt.clientY - rect.top) * (canvas.height / rect.height)
+    };
+  }
+
+  drawCanvas.addEventListener("pointerdown", (e) => { e.preventDefault(); drawing = true; lastPt = getCanvasPos(drawCanvas, e); });
+  drawCanvas.addEventListener("pointermove", (e) => {
+    if (!drawing || !lastPt) return;
+    e.preventDefault();
+    const pt = getCanvasPos(drawCanvas, e);
+    dctx.strokeStyle = penColor;
+    dctx.lineWidth = 10;
+    dctx.lineCap = "round";
+    dctx.lineJoin = "round";
+    dctx.beginPath();
+    dctx.moveTo(lastPt.x, lastPt.y);
+    dctx.lineTo(pt.x, pt.y);
+    dctx.stroke();
+    lastPt = pt;
+    render25DPreview();
+  });
+  ["pointerup", "pointerleave", "pointercancel"].forEach(ev => {
+    drawCanvas.addEventListener(ev, () => { drawing = false; lastPt = null; });
+  });
+
+  function render25DPreview() {
+    ctx25d.clearRect(0, 0, p25dCanvas.width, p25dCanvas.height);
+    ctx25d.fillStyle = "rgba(0, 0, 0, 0.45)";
+    ctx25d.beginPath();
+    ctx25d.ellipse(150, 258, 72, 14, 0, 0, Math.PI * 2);
+    ctx25d.fill();
+    for (let layer = 5; layer >= 1; layer--) {
+      ctx25d.save();
+      ctx25d.globalAlpha = layer === 1 ? 1 : 0.22;
+      ctx25d.drawImage(drawCanvas, 45 - layer * 2.5, 35 + layer * 2.5, 210, 210);
+      ctx25d.restore();
+    }
+    ctx25d.strokeStyle = "rgba(212, 175, 55, 0.7)";
+    ctx25d.lineWidth = 2;
+    ctx25d.beginPath();
+    ctx25d.arc(150, 140, 112, 0, Math.PI * 2);
+    ctx25d.stroke();
+    renderCustomCharList();
+  }
+
+  window.saveCustom25DChar = function() {
+    const nameInput = document.getElementById("customCharName");
+    const cname = (nameInput.value || "").trim() || `マイキャラ${state.customChars.length + 1}`;
+    const dataUrl = p25dCanvas.toDataURL("image/png");
+    state.customChars.unshift({ id: `C25D-${Date.now()}`, name: cname, dataUrl });
+    state.customChars = state.customChars.slice(0, 12);
+    refreshHUD();
+    renderCustomCharList();
+    autoSave("2.5Dキャラ作成");
+    playCustomVoice();
+    showToast(`✨「${cname}」を2.5D立体キャラとして登録！`);
+  };
+
+  function renderCustomCharList() {
+    const box = document.getElementById("customCharList");
+    if (!state.customChars.length) {
+      box.textContent = "左に絵を描いて「立体キャラ決定」を押すと保存されます。";
+      return;
+    }
+    box.innerHTML = "登録済み2.5Dキャラ：" + state.customChars.slice(0, 4).map(c => `<span style="color:var(--gold-light); font-weight:800;">[${c.name}]</span>`).join(" ");
+  }
+
+  window.playCustomVoice = function() {
+    try {
+      const AudioCtx = window.AudioContext || window.webkitAudioContext;
+      const actx = new AudioCtx();
+      const osc = actx.createOscillator();
+      const gain = actx.createGain();
+      osc.type = "triangle";
+      osc.frequency.setValueAtTime(440, actx.currentTime);
+      osc.frequency.exponentialRampToValueAtTime(720, actx.currentTime + 0.16);
+      gain.gain.setValueAtTime(0.14, actx.currentTime);
+      gain.gain.exponentialRampToValueAtTime(0.001, actx.currentTime + 0.22);
+      osc.connect(gain);
+      gain.connect(actx.destination);
+      osc.start();
+      osc.stop(actx.currentTime + 0.23);
+    } catch (e) {}
+    showToast("🔊 ピコ〜ン！（2.5Dキャラボイス）");
+  };
+
+  window.shuffleRoomCode = function() {
+    state.roomCode = String(Math.floor(1000 + Math.random() * 9000));
+    renderHub();
+    autoSave("合言葉更新");
+    showToast(`🎲 合言葉を ${state.roomCode} に変更しました`);
+  };
+
+  window.toggleOnlineSession = function(mode) {
+    state.onlineMode = state.onlineMode === mode ? null : mode;
+    initMission(game.missionNo);
+    renderHub();
+    autoSave("オンライン切替");
+    if (state.onlineMode === "coop") showToast("🤝 親子協力モードON！");
+    else if (state.onlineMode === "flip") showToast("⚔️ 対戦・ルール反転モードON！");
+    else showToast("オフライン待機に戻しました");
+  };
+
+  function renderHub() {
+    document.getElementById("roomCodeDisplay").textContent = state.roomCode;
+    const stBadge = document.getElementById("onlineStatusBadge");
+    const note = document.getElementById("onlineRuleNote");
+    if (state.onlineMode === "coop") {
+      stBadge.textContent = "🤝 協力プレイ中";
+      note.textContent = `合言葉【${state.roomCode}】で協力中：重機スピードアップ＆集荷サポートが有効です。`;
+    } else if (state.onlineMode === "flip") {
+      stBadge.textContent = "⚔️ 対戦・反転中";
+      note.textContent = `合言葉【${state.roomCode}】で対戦・反転中：残り時間50%で左右操作反転＆お宝2倍チャンスが発生します！`;
+    } else {
+      stBadge.textContent = "オフライン待機";
+      note.textContent = "合言葉を合わせると、重機現場でも「協力積み込み」や「後半ルール反転」を親子で楽しめます。";
+    }
+    const grid = document.getElementById("hubModesGrid");
+    grid.innerHTML = "";
+    HUB_10_MODES.forEach(m => {
+      const box = document.createElement("div");
+      box.className = "mode-box" + (m.ready ? " ready" : "");
+      box.innerHTML = `
+        <div style="font-weight:800; color:${m.ready ? "var(--gold-light)" : "#E2E8F0"};">${m.no}. ${m.name}</div>
+        <div style="font-size:10px; color:#94A3B8; margin-top:3px;">${m.desc}</div>
+        <span class="mode-badge ${m.ready ? "badge-play" : "badge-next"}">${m.ready ? "プレイ可能" : "順次拡張予定"}</span>
+      `;
+      box.onclick = () => {
+        if (m.ready) switchTab("site");
+        else showToast(`「${m.name}」は1の完成後に順次連動予定（キャラ＆図鑑は共通）`);
+      };
+      grid.appendChild(box);
+    });
+  }
+
+  window.confirmResetSave = function() {
+    if (!confirm("本当にHIROgamesのセーブデータを初期化しますか？（1回目の確認）")) return;
+    if (!confirm("すべてのミッション進捗・800種図鑑・育成がリセットされます。よろしいですか？（最終確認）")) return;
+    localStorage.removeItem(STORAGE_KEY);
+    state = defaultState();
+    refreshHUD();
+    initMission(1);
+    renderGarage();
+    renderZukan();
+    renderHub();
+    showToast("データを初期化しました");
+  };
+
+  refreshHUD();
+  initMission(state.currentMission || 1);
+  renderGarage();
+  renderZukan();
+  render25DPreview();
+  renderHub();
+  requestAnimationFrame(gameLoop);
+})();
+</script>
+</body>
+</html>
